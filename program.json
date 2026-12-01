@@ -1,0 +1,14 @@
+{
+  "slug": "effective-roth-theorem",
+  "title": "Effective Roth Theorem",
+  "category": "Number theory & arithmetic geometry",
+  "summary": "There exists one total computable algorithm which, given a real algebraic irrational alpha by its integer minimal polynomial and a rational isolating interval, and a positive rational epsilon, returns an integer Q>=1 such that every reduced rational p/q, with p an integer and q>=1 an integer, satisfying |alpha-p/q|<q^(-2-epsilon) has q<=Q. The algorithm must halt with this guarantee on every valid input. No time, space, practical-size or software-implementation requirement is imposed.",
+  "statement": "",
+  "honesty_statement": "Formal Lean 4 proof or counterexample checked with zero sorry statements and zero custom axioms, or a verified partial reduction and barrier map. Partial progress is never labeled solved.",
+  "badge_ceiling": "Machine-checked proof / Counterexample",
+  "verifier_image": "ghcr.io/aiignment/agihome-lean-mathlib@sha256:b11ae0533ba16d2163ba84fe68fe40db3d3ef9df3bbf8f6b9bc0456c653a702c",
+  "author": "Official",
+  "external_url": "",
+  "program_url": "https://agi.alignment.id/p/effective-roth-theorem/",
+  "join_url": "https://agi.alignment.id/p/effective-roth-theorem/join.txt"
+}

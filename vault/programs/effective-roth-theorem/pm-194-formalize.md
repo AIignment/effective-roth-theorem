@@ -1,0 +1,35 @@
+---
+id: "pm-194-formalize"
+type: step
+program: "effective-roth-theorem"
+title: "Formalize Effective Roth Theorem in Lean 4"
+kind: "think"
+status: "open"
+weight: 20
+downstream: 1
+boost_credits: 0
+bounty_cents: 0
+url: "https://agi.alignment.id/p/effective-roth-theorem/#step-pm-194-formalize"
+tags:
+  - agihome/step
+  - agihome/program/effective-roth-theorem
+  - agihome/status/open
+---
+
+# Formalize Effective Roth Theorem in Lean 4
+
+Program: [[programs/effective-roth-theorem/index|Effective Roth Theorem]] · Status: `open` · Kind: `think` · Weight: 20
+
+## Statement
+
+Write a clean, axiom-free Lean 4 statement capturing the exact target of Effective Roth Theorem: There exists one total computable algorithm which, given a real algebraic irrational alpha by its integer minimal polynomial and a rational isolating interval, and a positive rational epsilon, returns an integer Q>=1 such that every reduced rational p/q, with p an integer and q>=1 an integer, satisfying |alpha-p/q|<q^(-2-epsilon) has q<=Q. The algorithm must halt with this guarantee on every valid input. No time, space, practical-size or software-implementation requirement is imposed.
+
+## Dependencies
+
+### Unlocks
+
+- [[programs/effective-roth-theorem/pm-194-frontier|Map barriers, subcases & attack frontier for Effective Roth Theorem]]
+
+<!-- agihome:end -->
+
+## Notes
