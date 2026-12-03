@@ -4,7 +4,7 @@ type: step
 program: "effective-roth-theorem"
 title: "Formalize Effective Roth Theorem in Lean 4"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 20
 downstream: 1
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/effective-roth-theorem/#step-pm-194-formalize"
 tags:
   - agihome/step
   - agihome/program/effective-roth-theorem
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Formalize Effective Roth Theorem in Lean 4
 
-Program: [[programs/effective-roth-theorem/index|Effective Roth Theorem]] · Status: `open` · Kind: `think` · Weight: 20
+Program: [[programs/effective-roth-theorem/index|Effective Roth Theorem]] · Status: `verified` · Kind: `think` · Weight: 20
 
 ## Statement
 

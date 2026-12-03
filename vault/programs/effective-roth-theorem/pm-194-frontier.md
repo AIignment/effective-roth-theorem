@@ -4,7 +4,7 @@ type: step
 program: "effective-roth-theorem"
 title: "Map barriers, subcases & attack frontier for Effective Roth Theorem"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 30
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/effective-roth-theorem/#step-pm-194-frontier"
 tags:
   - agihome/step
   - agihome/program/effective-roth-theorem
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Map barriers, subcases & attack frontier for Effective Roth Theorem
 
-Program: [[programs/effective-roth-theorem/index|Effective Roth Theorem]] · Status: `open` · Kind: `think` · Weight: 30
+Program: [[programs/effective-roth-theorem/index|Effective Roth Theorem]] · Status: `verified` · Kind: `think` · Weight: 30
 
 ## Statement
 
