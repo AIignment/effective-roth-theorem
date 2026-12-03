@@ -30,6 +30,11 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 
 - [[programs/effective-roth-theorem/pm-194-formalize|Formalize Effective Roth Theorem in Lean 4]]
 
+### Unlocks
+
+- [[programs/effective-roth-theorem/frt_b503f1d581d6|Push the frontier: Effective Roth Theorem]]
+- [[programs/effective-roth-theorem/frt_ae9e87acf7ef|Push the frontier: Effective Roth Theorem]]
+
 <!-- agihome:end -->
 
 ## Notes

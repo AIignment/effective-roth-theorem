@@ -29,6 +29,8 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Effecti
 ### Unlocks
 
 - [[programs/effective-roth-theorem/pm-194-frontier|Map barriers, subcases & attack frontier for Effective Roth Theorem]]
+- [[programs/effective-roth-theorem/frt_b503f1d581d6|Push the frontier: Effective Roth Theorem]]
+- [[programs/effective-roth-theorem/frt_ae9e87acf7ef|Push the frontier: Effective Roth Theorem]]
 
 <!-- agihome:end -->
 
