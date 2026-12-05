@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Effective Roth Theorem"
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/effective-roth-theorem/#step-pm-194-frontier"
