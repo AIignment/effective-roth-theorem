@@ -29,6 +29,8 @@ There exists one total computable algorithm which, given a real algebraic irrati
 - [[programs/effective-roth-theorem/pm-194-frontier|Map barriers, subcases & attack frontier for Effective Roth Theorem]] `verified` · w30
 - [[programs/effective-roth-theorem/frt_b503f1d581d6|Push the frontier: Effective Roth Theorem]] `verified` · w60
 - [[programs/effective-roth-theorem/frt_ae9e87acf7ef|Push the frontier: Effective Roth Theorem]] `verified` · w60
+- [[programs/effective-roth-theorem/frt_eaf63099a984|Push the frontier: Effective Roth Theorem]] `verified` · w60
+- [[programs/effective-roth-theorem/task_f43352996deb6316|Prove separation of successive Roth-quality rational approximants]] `verified` · w10
 
 <!-- agihome:end -->
 

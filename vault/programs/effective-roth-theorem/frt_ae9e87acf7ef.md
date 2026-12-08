@@ -6,7 +6,7 @@ title: "Push the frontier: Effective Roth Theorem"
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/effective-roth-theorem/#step-frt_ae9e87acf7ef"
@@ -31,6 +31,10 @@ There exists one total computable algorithm which, given a real algebraic irrati
 - [[programs/effective-roth-theorem/frt_b503f1d581d6|Push the frontier: Effective Roth Theorem]]
 - [[programs/effective-roth-theorem/pm-194-formalize|Formalize Effective Roth Theorem in Lean 4]]
 - [[programs/effective-roth-theorem/pm-194-frontier|Map barriers, subcases & attack frontier for Effective Roth Theorem]]
+
+### Unlocks
+
+- [[programs/effective-roth-theorem/frt_eaf63099a984|Push the frontier: Effective Roth Theorem]]
 
 <!-- agihome:end -->
 
