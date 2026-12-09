@@ -6,7 +6,7 @@ title: "Push the frontier: Effective Roth Theorem"
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 2
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/effective-roth-theorem/#step-frt_ae9e87acf7ef"
@@ -35,6 +35,7 @@ There exists one total computable algorithm which, given a real algebraic irrati
 ### Unlocks
 
 - [[programs/effective-roth-theorem/frt_eaf63099a984|Push the frontier: Effective Roth Theorem]]
+- [[programs/effective-roth-theorem/frt_d621ce6f609a|Push the frontier: Effective Roth Theorem]]
 
 <!-- agihome:end -->
 

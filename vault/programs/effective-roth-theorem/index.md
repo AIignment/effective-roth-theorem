@@ -31,6 +31,8 @@ There exists one total computable algorithm which, given a real algebraic irrati
 - [[programs/effective-roth-theorem/frt_ae9e87acf7ef|Push the frontier: Effective Roth Theorem]] `verified` · w60
 - [[programs/effective-roth-theorem/frt_eaf63099a984|Push the frontier: Effective Roth Theorem]] `verified` · w60
 - [[programs/effective-roth-theorem/task_f43352996deb6316|Prove separation of successive Roth-quality rational approximants]] `verified` · w10
+- [[programs/effective-roth-theorem/frt_d621ce6f609a|Push the frontier: Effective Roth Theorem]] `verified` · w60
+- [[programs/effective-roth-theorem/task_8cc3211b4784c630|Prune endpoint Thue equations for the real cube root of two]] `verified` · w10
 
 <!-- agihome:end -->
 

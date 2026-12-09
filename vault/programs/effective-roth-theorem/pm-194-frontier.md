@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Effective Roth Theorem"
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 4
+downstream: 6
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/effective-roth-theorem/#step-pm-194-frontier"
@@ -35,6 +35,7 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 - [[programs/effective-roth-theorem/frt_b503f1d581d6|Push the frontier: Effective Roth Theorem]]
 - [[programs/effective-roth-theorem/frt_ae9e87acf7ef|Push the frontier: Effective Roth Theorem]]
 - [[programs/effective-roth-theorem/frt_eaf63099a984|Push the frontier: Effective Roth Theorem]]
+- [[programs/effective-roth-theorem/frt_d621ce6f609a|Push the frontier: Effective Roth Theorem]]
 
 <!-- agihome:end -->
 
