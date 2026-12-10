@@ -6,7 +6,7 @@ title: "Formalize Effective Roth Theorem in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 7
+downstream: 11
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/effective-roth-theorem/#step-pm-194-formalize"
@@ -33,6 +33,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Effecti
 - [[programs/effective-roth-theorem/frt_ae9e87acf7ef|Push the frontier: Effective Roth Theorem]]
 - [[programs/effective-roth-theorem/frt_eaf63099a984|Push the frontier: Effective Roth Theorem]]
 - [[programs/effective-roth-theorem/frt_d621ce6f609a|Push the frontier: Effective Roth Theorem]]
+- [[programs/effective-roth-theorem/frt_823465b3b147|Push the frontier: Effective Roth Theorem]]
 
 <!-- agihome:end -->
 

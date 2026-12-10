@@ -6,7 +6,7 @@ title: "Push the frontier: Effective Roth Theorem"
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 1
+downstream: 5
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/effective-roth-theorem/#step-frt_d621ce6f609a"
@@ -38,6 +38,7 @@ There exists one total computable algorithm which, given a real algebraic irrati
 ### Unlocks
 
 - [[programs/effective-roth-theorem/task_8cc3211b4784c630|Prune endpoint Thue equations for the real cube root of two]]
+- [[programs/effective-roth-theorem/frt_823465b3b147|Push the frontier: Effective Roth Theorem]]
 
 <!-- agihome:end -->
 
